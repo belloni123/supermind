@@ -4,6 +4,16 @@ Supermind é uma skill e um plugin para orientar quem lidera um clube de empres�
 
 [Leia a história pública das 100 perguntas](https://supermind-debate.vercel.app) · [Confira a versão 2.1.1](docs/validacao-2.1.1.md) · [Abra a skill](skills/supermind/SKILL.md)
 
+## Instalar no ChatGPT
+
+[Baixar Supermind 2.1.1 para o ChatGPT](https://github.com/belloni123/supermind/releases/download/v2.1.1/supermind-2.1.1.zip)
+
+1. Mantenha o ZIP compactado. Use o arquivo do link acima. O ZIP de código-fonte do GitHub tem outra estrutura.
+2. Abra o ChatGPT na web com sua conta e procure **Plugins → Adicionar arquivo ZIP**. A opção depende da conta e das permissões do espaço.
+3. Selecione o ZIP, confirme a importação e abra o Supermind em uma conversa nova. Cada cópia é independente. Para atualizar, importe a nova versão quando disponível.
+
+[Orientações da OpenAI](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
+
 ## Kit para o primeiro encontro
 
 [Abrir roteiro, fichas e painel no mesmo link](https://supermind-debate.vercel.app/#kit) · [Baixar para uso offline](https://supermind-debate.vercel.app/kit/kit-encontro.zip)
@@ -54,7 +64,7 @@ O reteste também mostrou um risco em comparações de custos. Quando há promes
 
 ## Como usar
 
-No Codex, selecione **$supermind**. No ChatGPT, abra o [plugin privado Supermind](https://chatgpt.com/plugins/plugins_6b25675b2ffc8191858b85f78990417c) e selecione-o pelo menu de plugins. A menção depende de qual superfície e conta estão ativas.
+No Codex, selecione **$supermind**. No ChatGPT, selecione a cópia que você importou pelo menu de plugins.
 
 Escolha **mentor** para decidir, **professor** para aprender, **conselheiro estratégico** para comparar cenários ou **auditor** para confrontar uma proposta. O Supermind também escolhe conforme a pergunta.
 
@@ -103,16 +113,16 @@ Uma devolutiva começa pela decisão sugerida, explica por que ela faz sentido, 
 
 ## Versões e material para compartilhar
 
-O [repositório privado](https://github.com/belloni123/supermind) reúne a versão 2.1.1, a documentação e os testes. Para consultar a linha de base, abra o [Supermind 2.0 original](https://github.com/belloni123/supermind/tree/5d5a1915eb3ae4705d54b26ffee2521c1cad8b2c). A comparação de três ambientes continua separada. O [Supermind 2.1.0](https://github.com/belloni123/supermind/tree/5788b9e5656fe7fc3f0c9e74bcb9fdf720ec601c) continua acessível. As candidatas rc.2 a rc.4 seguem como material de pesquisa.
+O [repositório público](https://github.com/belloni123/supermind) reúne a versão 2.1.1, a documentação e os testes. Para consultar a linha de base, abra o [Supermind 2.0 original](https://github.com/belloni123/supermind/tree/5d5a1915eb3ae4705d54b26ffee2521c1cad8b2c). A comparação de três ambientes continua separada. O [Supermind 2.1.0](https://github.com/belloni123/supermind/tree/5788b9e5656fe7fc3f0c9e74bcb9fdf720ec601c) continua acessível. As candidatas rc.2 a rc.4 seguem como material de pesquisa.
 
-Para compartilhar com alguém sem acesso ao repositório, envie o [caderno público do debate](https://supermind-debate.vercel.app). Ele traz dez casos recontados, dinâmicas de 20 e 60 minutos para 30 empresários e uma simulação de caixa. A oficina de 45 minutos da skill é uma alternativa para encontros mais curtos. O site estático está em [site/](site/index.html) e pode ser testado no computador com `python3 -m http.server --bind 127.0.0.1 --directory site 8080`. Publique apenas a pasta `site/`.
+Para compartilhar o material de encontro, envie o [caderno público do debate](https://supermind-debate.vercel.app). Ele traz dez casos recontados, dinâmicas de 20 e 60 minutos para 30 empresários e uma simulação de caixa. A oficina de 45 minutos da skill é uma alternativa para encontros mais curtos. O site estático está em [site/](site/index.html) e pode ser testado no computador com `python3 -m http.server --bind 127.0.0.1 --directory site 8080`. Publique apenas a pasta `site/`.
 
 ## Instalação local no Codex
 
-Para usar a skill sem depender do plugin, clone o repositório privado com uma conta autorizada e copie a pasta da skill. A instalação inclui os arquivos de referência. Se o destino já existir, compare as versões antes de substituir.
+Para usar a skill sem depender do plugin, clone o repositório público e copie a pasta da skill. A instalação inclui os arquivos de referência. Se o destino já existir, compare as versões antes de substituir.
 
 ```bash
-git clone git@github.com:belloni123/supermind.git
+git clone https://github.com/belloni123/supermind.git
 cd supermind
 mkdir -p ~/.agents/skills
 test ! -e ~/.agents/skills/supermind && cp -R skills/supermind ~/.agents/skills/supermind
