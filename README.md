@@ -4,6 +4,12 @@ Supermind é uma skill e um plugin para orientar quem lidera um clube de empres�
 
 [Leia a história pública das 100 perguntas](https://supermind-debate.vercel.app) · [Confira a versão 2.1.1](docs/validacao-2.1.1.md) · [Abra a skill](skills/supermind/SKILL.md)
 
+## Kit para o primeiro encontro
+
+[Abrir roteiro, fichas e painel no mesmo link](https://supermind-debate.vercel.app/#kit) · [Baixar para uso offline](https://supermind-debate.vercel.app/kit/kit-encontro.zip)
+
+Convide outro membro para conduzir os 20 minutos. Imprima um guia para quem conduz e uma folha privada por participante. A gestão recebe somente os canhotos opcionais. Use o painel sem nomes e mantenha a ficha exportada em local privado. A Mentoria Multidisciplinar rc.5 é um piloto independente e não faz parte do download.
+
 ## O que a versão 2.1.1 corrigiu
 
 Em seis situações avaliadas por dois agentes sem identificar as versões, o Supermind 2.1.0 atendeu a 22 dos 24 critérios. As duas omissões mudavam o que o gestor podia fazer com a resposta.

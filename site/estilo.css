@@ -98,3 +98,6 @@ footer{flex-direction:column;align-items:start;gap:12px}.split p:last-child{marg
 
 #teste summary{color:var(--yellow)}#teste details{border-color:#ffffff4f}
 #oficina details+details{margin-top:14px}#novarodada{scroll-margin-top:28px}
+
+.kitlinks,.materiais a{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.kitlinks>a:last-child{font-size:16px;color:var(--blue);text-decoration:underline}
+#kit{padding:52px 0 70px;border-top:1px solid var(--line)}#kit p{margin:20px 0 26px}.materiais a{padding:17px 0;justify-content:space-between;border-bottom:1px solid var(--line);color:var(--blue);font-weight:600;gap:6px}.materiais p,.materiais small{font-size:15px;color:var(--muted);font-weight:400}

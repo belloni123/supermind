@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>Clube · Revisão do ciclo</title>
+<style>
+*{box-sizing:border-box}body{color:#143537;background:#f5f4ee;margin:0;font:16px/1.55 system-ui,sans-serif}main{max-width:960px;margin:auto;padding:36px 20px}h1,h2,h3,p{margin:0 0 .65em}h1,h2{font:normal 44px/1.12 Georgia,serif}h2{font-size:26px}small,.hint{color:#47635f;font-size:14px}section{border-radius:16px;padding:24px 26px;background:#fff;border:1px solid #d7e0da;margin:18px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px}input,select,textarea,button,.button{font:inherit;padding:10px;border-radius:7px;border:1px solid #91aaa2;background:white;color:inherit;min-width:0;width:100%}input,select,textarea{margin-top:6px}button,.button{display:inline-block;width:auto;cursor:pointer;font-size:14px;font-weight:600;text-decoration:none}.primary{background:#055b50;color:white;border-color:#055b50}.bar{display:flex;gap:9px;flex-wrap:wrap}textarea{min-height:65px;resize:vertical}label{display:block;font-size:14px;font-weight:500;margin:8px 0}label:focus-within{color:#026e59}.item{display:grid;grid-template-columns:2.6fr repeat(3,1fr);align-items:center;gap:10px;border-top:1px solid #d7e0da}.item label{font-size:13px}.item b{font-size:14px}output{display:block;background:#e9f5ef;color:#154a41;border-radius:10px;padding:16px;margin:14px 0 0;white-space:pre-wrap}output.warn{background:#fff1da;color:#743618}.cap{letter-spacing:2px;font-weight:700;color:#056956;font-size:12px}.stat{font:24px Georgia,serif;color:#055b50}.label{display:block;font-size:13px;color:#47635f}#info{font-weight:600;margin:10px 0}#upload{display:none}header{border-bottom:1px solid #abc2b9;margin-bottom:22px;padding-bottom:20px}@media(max-width:560px){h1{font-size:34px}main{padding:22px 12px}section{padding:17px}.item{grid-template-columns:repeat(3,1fr)}.item b{grid-column:1/4;margin-top:12px}.grid{gap:8px}input{max-width:100%}}@media print{.bar,#info{display:none}body{background:white;font-size:11pt}section{break-inside:avoid}main{padding:0}textarea{height:auto}}
+</style>
+<main><header><p class=cap>CLUBE DE EMPRESÁRIOS &nbsp; / &nbsp; PILOTO</p>
+<h1>O que vale levar adiante?</h1>
+<p>Uma decisão sobre o próximo ciclo em três momentos. Preencha apenas totais e aprendizados de gestão. Não inclua nomes, relatos privados ou identificação de empresas.</p>
+<nav class=bar><a class="button primary" href="guia-facilitador.pdf">Guia de 20 minutos</a><a class=button href="folha-do-membro.pdf">Folha do membro</a><a class=button href="roteiro.html">Roteiro e convite</a></nav></header>
+<div class=bar><button id=exportar class=primary>Salvar ficha local</button><button id=abrir>Abrir ficha salva</button><input type=file id=upload accept=".json"><button id=limpar>Limpar tela</button></div>
+<div id=info role=status></div><div class=hint>Sem envio ou gravação automática. Salve o arquivo JSON antes de fechar e guarde-o em local privado. Ele contém texto simples. Apague quando a revisão terminar.</div>
+<form id=form autocomplete=off>
+<section><p class=cap>01 &nbsp; / &nbsp; ANTES</p><h2>Que sinal mudaria a decisão?</h2>
+<div class=grid><label>Encontro<input id=data type=date></label><label>Pessoas no clube<input type=number id=base min=1 value=30></label><label>Data de revisão<input type=date id=revisao></label></div>
+<label>Previsão do facilitador, escrita antes de ouvir o fundador<textarea id=previsao maxlength=700 placeholder="O que imagino que acontecerá? O que me faria mudar de ideia?"></textarea></label>
+<label>O que a pessoa que facilita pode decidir sozinha?<textarea id=autonomia maxlength=700 placeholder="Registre o limite, a pessoa por função que resolve exceções e o que fazer na ausência dela."></textarea></label></section>
+<section><p class=cap>02 &nbsp; / &nbsp; APÓS O ENCONTRO</p><h2>O que foi possível observar?</h2>
+<div class=grid><label>Presentes<input id=presentes type=number min=0></label><label>Canhotos recebidos, inclusive em branco<input id=fichas type=number min=0></label></div>
+<p class=hint>Conte um sinal por pergunta em cada ficha. Ignore linhas em branco ou com mais de uma opção. Digite 0 quando a contagem for zero. Deixe vazio se ainda não contou.</p>
+<div id=itens></div><output id=leitura aria-live=polite></output>
+<label>Qual mudança a equipe oferece ao grupo em até sete dias?<textarea id=mudanca maxlength=700 placeholder="Ação, função responsável, prazo e critério de revisão."></textarea></label></section>
+<section><p class=cap>03 &nbsp; / &nbsp; NO FECHAMENTO</p><h2>Como ficou a renovação?</h2>
+<p class=hint>Use a mesma janela e a mesma regra de elegibilidade. Entre os elegíveis, conte apenas renovações efetivas. Separe decisões pendentes das saídas confirmadas. Não associe a resposta de ninguém à cobrança.</p>
+<div class=grid><label>Elegíveis<input id=elegiveis type=number min=0></label><label>Renovaram<input id=renovados type=number min=0></label><label>Saíram<input id=sairam type=number min=0></label></div>
+<output id=comercial aria-live=polite></output></section>
+<section><h2>O grupo avançou sem o fundador?</h2><label>Na próxima situação, outra pessoa decidiu e reviu a escolha?<select id=ajuda><option>Ainda sem evidência</option><option>Precisou da intervenção do fundador</option><option>Decidiu com uma pista</option><option>Decidiu e reviu sem ajuda</option></select></label>
+<label>Qual episódio sustenta essa leitura? O que ainda falta verificar?<textarea maxlength=700 id=episodio></textarea></label>
+<label>Decisão da gestão, motivo e data para reconsiderar<textarea id=decisao maxlength=700 placeholder="Preservar, ajustar ou encerrar? Quem decide? Como vamos dar retorno?"></textarea></label>
+<p class=hint>Um encontro mostra o que foi relatado naquele momento. Atribuir renovação à atividade exigiria evidência adicional. Pouca adesão à consulta deixa as experiências ausentes em aberto.</p></section></form>
+<div class=bar><button class=primary id=salvar>Salvar ficha local</button></div></main>
+<script>
+const $=id=>document.getElementById(id), frases=['Lembrei de algo que teve valor para mim.','Consigo decidir o próximo passo por conta própria.','Senti pressão para falar ou renovar.'];
+$('itens').innerHTML=frases.map((s,i)=>'<div class=item><b>'+s+'</b>'+['Sim','Não','Em dúvida'].map((l,j)=>'<label>'+l+'<input aria-label="'+s+' '+l+'" id="q'+i+j+'" min=0 type=number></label>').join('')+'</div>').join('');
+const fields=Array.from($('form').elements), value=id=>$(id).value===''?null:Number($(id).value), pct=(a,b)=>b?a+' de '+b+' ('+(100*a/b).toLocaleString('pt-BR',{maximumFractionDigits:1})+'%)':'sem base para calcular';
+function show(id,t,w=false){$(id).textContent=t;$(id).className=w?'warn':''}
+function compute(){
+ let [b,p,f,e,r,s]=['base','presentes','fichas','elegiveis','renovados','sairam'].map(value),error='';
+ if(!b||fields.some(x=>!x.validity.valid||(x.type==='number'&&x.value!==''&&!Number.isSafeInteger(+x.value))))error='Confira as contagens inteiras e o tamanho do clube.';
+ if($('revisao').value&&$('data').value>$('revisao').value)error='A revisão deve ocorrer no encontro ou depois.';
+ if((p!==null&&p>b)||(f!==null&&f>(p??b)))error='Confira o total de presentes e canhotos. Use no máximo um canhoto por pessoa.';
+ let lines=[],press=value('q20')>0;
+ if(p!==null&&f!==null)lines.push('Cobertura da devolução, incluindo fichas em branco — '+pct(f,p)+'.');
+ for(let i=0;i<3;i++){
+  let v=[0,1,2].map(j=>value('q'+i+j)),n=v.reduce((x,y)=>x+(y||0),0);
+  if(n>(f??p??b))error='A soma das opções de cada pergunta não pode exceder os canhotos, os presentes ou o grupo.';
+  if(f!==null&&!v.includes(null))lines.push(['Valor lembrado','Próximo passo por conta própria','Pressão relatada'][i]+' — '+pct(v[0],n)+' nas respostas válidas. Sem marca válida em '+(f-n)+' canhoto(s).');
+ }
+ if(e!==null&&e>b||(r??0)+(s??0)>(e??b))error='Renovações e saídas não podem ultrapassar os elegíveis, nem os elegíveis ultrapassar o grupo.';
+ if(error){show('leitura',error,true);show('comercial',error,true);return false}
+ if(press)lines.push('Houve relato de pressão. Interrompa a prática que causou desconforto e reveja a condução antes de repetir. Não tente identificar a pessoa.');
+ if(!lines.length)lines.push('Aguardando contagens. Nenhuma resposta foi presumida.');
+ show('leitura',lines.join('\n\n'),press);
+ show('comercial',[e,r,s].includes(null)?'Aguardando as três contagens comerciais.':e?'Renovação efetiva — '+pct(r,e)+'. Pendentes — '+(e-r-s)+'. Saídas — '+s+'.':'Não há pessoas elegíveis para calcular a taxa.');
+ return true
+}
+const state=()=>Object.fromEntries(fields.map(x=>[x.id,x.value]));
+function save(){if(!compute()){show('info','Revise as contagens antes de salvar.');return}
+ const url=URL.createObjectURL(new Blob([JSON.stringify({versao:1,dados:state()},null,2)],{type:'application/json'}));let a=document.createElement('a');a.href=url;a.download='clube-'+($('data').value||'piloto')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000);show('info','Download solicitado. Confira o arquivo antes de fechar.')}
+$('exportar').onclick=$('salvar').onclick=save;$('abrir').onclick=()=>$('upload').click();
+$('upload').onchange=async e=>{let old=state();try{let file=e.target.files[0];if(!file)return;if(file.size>50000)throw Error();let o=JSON.parse(await file.text());
+ if(o.versao!==1||!o.dados||Object.keys(o.dados).length!==fields.length)throw Error();
+ for(let x of fields){let v=o.dados[x.id];if(typeof v!=='string'||v.length>700)throw Error();x.value=v;if(x.value!==v)throw Error()}
+ if(!compute())throw Error();
+ if(!confirm('Substituir os dados da tela pela ficha selecionada?')){for(let x of fields)x.value=old[x.id];compute();return}
+ show('info','Ficha carregada. Confira a data e as contagens.');
+ }catch{for(let x of fields)x.value=old[x.id];compute();show('info','Arquivo inválido. Mantive os dados anteriores.')}finally{e.target.value=''}};
+$('form').oninput=()=>{compute();show('info','Alterações ainda não salvas.')};$('form').onsubmit=e=>e.preventDefault();$('limpar').onclick=()=>{if(confirm('Limpar os campos? Arquivos salvos permanecem no dispositivo.')){$('form').reset();compute();show('info','Tela limpa.')}};compute();
+</script></html>
