@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "supermind",
-  "version": "2.0.0",
-  "description": "Mentoria prática e referenciada para clubes de empresários, comunidades de membros e grupos de liderança em empresas.",
+  "version": "2.1.0",
+  "description": "Mentoria para comunidades e negócios. Avalie renovação, crescimento, liderança e parcerias com critérios de decisão e fontes verificáveis.",
   "author": {
     "name": "Felipe Belloni"
   },
@@ -11,7 +11,7 @@
       "interface": {
         "displayName": "Supermind",
         "shortDescription": "Mentoria para comunidades",
-        "longDescription": "Avalie 12 dimensões da comunidade, planeje renovações, teste decisões com perspectivas divergentes e acompanhe valor entre membros, liderança, capacidade e caixa.",
+        "longDescription": "Avalie 12 dimensões da comunidade, planeje renovações e teste decisões. Antes de assumir uma parceria, verifique caixa até o repasse, poder de assinatura e riscos para a missão.",
         "developerName": "Felipe Belloni",
         "category": "Productivity",
         "capabilities": [

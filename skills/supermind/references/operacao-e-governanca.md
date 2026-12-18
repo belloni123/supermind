@@ -1,5 +1,7 @@
 # Operação e governança
 
+Para patrocínio, parceria ou despesa em nome da entidade, aplique [caixa até o repasse, alçada e impedimentos](compromissos.md) antes de assumir o compromisso.
+
 Um clube começa a funcionar como ecossistema quando há caminhos recorrentes para que membros encontrem pares, troquem ajuda e criem algo juntos, com papéis e recursos que sobrevivem a uma ausência do fundador. Para decidir onde atuar, observe primeiro onde o vínculo depende de uma pessoa, de um evento ou de uma entrega central. Aplique as alavancas de acordo com os dados locais.
 
 ## A jornada de um membro
@@ -53,3 +55,9 @@ Mapeie os vencimentos e fixe uma data de decisão anterior ao primeiro compromis
 - **Clube em expansão.** Peça que a liderança explique como a próxima turma será acolhida, qual par cada pessoa pode encontrar, o que continua disponível a veteranos e quem cobre faltas. Se as células atendem em ritmos diferentes, cresça apenas onde há capacidade. Preserve um encontro que reconecte o todo e um canal pelo qual aprendizados locais cheguem à operação.
 
 Antes de acelerar, procure um ciclo conduzido sem o fundador, primeiros vínculos confirmados, comparações de recorrência e renovação por tempo de casa e capacidade para acolher sem trabalho oculto. Convite pelo membro é uma opção. Acesso ao grupo e prestígio por contribuição pedem critérios coerentes com o propósito e explicáveis a quem ficou de fora. [New Power, cap. 4, PDF pp. 78–81](mapa-de-fontes.md#heimans-e-timms), [Get Together, caps. 6 e 7, PDF pp. 77 e 86](mapa-de-fontes.md#richardson-huynh-e-sotto).
+
+## Quando a decisão afeta pessoas que ficaram de fora
+
+Para uma vaga disputada, combine critérios acessíveis, declare conflitos e trate o empate de forma verificável. Descreva como, por qual canal e quando todos receberão o resultado, inclusive os não escolhidos. Proteja identidades. Informe como contestar erros, a data de revisão da fila e a próxima oportunidade que a equipe realmente consegue oferecer. Preserve tempo de aprendizagem, um responsável pela passagem e uma tarefa que o novo participante possa executar.
+
+Ao mudar uma alçada, diferencie a regra geral da exceção. Escreva para a equipe quem autoriza o que ultrapassa o limite e onde encontrar essa pessoa e o suplente. Se o nome faltar, direcione a um papel com competência documentada e indique onde confirmar o canal antes da oferta. Uma fala ambígua pede correção por quem a fez. Verifique na revisão seguinte uma amostra das decisões normais e das exceções, sem centralizar de volta todas as aprovações.

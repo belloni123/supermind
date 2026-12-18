@@ -1,5 +1,7 @@
 # Medição e economia
 
+Para patrocínio, parceria ou despesa em nome da entidade, aplique [caixa até o repasse, alçada e impedimentos](compromissos.md) antes de assumir o compromisso.
+
 Comece pela decisão que o indicador precisa informar. Separe retenção contratual, participação, valor percebido ou aplicado e saúde da operação. Conte pessoas distintas e declare o período e o denominador. Compare turmas com tempo de exposição semelhante. Nos grupos pequenos, leia a contagem e os relatos antes de interpretar variação percentual.
 
 ## Painel mínimo
