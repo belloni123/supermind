@@ -11,7 +11,7 @@ skill = 'skills/supermind'
 def check(root):
     s = root/skill
     manifest=json.loads((root/'plugin.json').read_text())
-    assert manifest['name']=='supermind' and manifest['version']=='2.1.0'
+    assert manifest['name']=='supermind' and manifest['version']=='2.1.1'
     assert manifest['$schema']=='https://agent-plugins.org/schemas/1.0.0/plugin.schema.json'
     body = (s/'SKILL.md').read_text()
     y = yaml.safe_load(body.split('---')[1])

@@ -28,6 +28,15 @@ Para crescer de 80 a 200 em seis meses são necessárias 120 entradas líquidas,
 
 Ao dividir um clube, preserve vínculos escolhidos, ofereça transição reversível e uma prática que reúna núcleos. Para abrir cidade ou licenciar, teste primeiro demanda, anfitrião e suplente locais, uma atividade autônoma, custo de coordenação e uma contestação fictícia. Combine o que todos preservam (promessa, sigilo, recursos e resposta a incidentes) e o que pode variar (linguagem, horário e formato). Observe quem perdeu acesso. [Operação e governança](operacao-e-governanca.md)
 
+### O piloto representa o crescimento proposto?
+
+Separe autorizar uma expansão definitiva de testar uma hipótese em pequena escala. Um ensaio com os membros atuais mede o que acontece entre eles. Para avaliar um novo núcleo, turno ou perfil, inclua esse grupo. Se houver restrições de acesso ou segurança, diga o que não se poderá concluir e que condição liberaria o teste.
+
+- Descreva a população, convites, adesões, distribuição entre grupos e por que a amostra expõe a dificuldade nova. Use uma referência observável do grupo de origem para detectar queda de qualidade ou sobrecarga. Se não houver referência, diga qual medida ainda falta. Limite a conclusão à carga efetivamente testada. Uma amostra com dois núcleos testa coordenação entre eles. Para prometer capacidade plena, teste também picos, filas e faltas na carga pretendida.
+- Faça a conta por pessoa e por semana. Inclua formação de pares, comunicação, retorno, revisão de terceiros e contingência. Separe tempo voluntário dos membros e tempo dos facilitadores. Dê a cada responsável um suplente com acesso, limite e poder de pausar ou redistribuir sem o fundador.
+- Registre antes a decisão provável e o critério. Depois identifique o que a troca alterou ou confirmou, uma ação observável, outras influências e o que continua sem evidência. Peça a outro par que confira com autorização, sem recolher histórias privadas. Preserve na contagem previstos, recusas, ausências e retornos ainda pendentes.
+- Combine antes quando avançar, ajustar ou recuar. Exija contribuição verificável nos grupos envolvidos e execução dentro da capacidade, sem resgate pelo fundador. Se uma dimensão falhar, corrija e repita antes de crescer. Um limiar sugerido é uma hipótese operacional.
+
 ## Opções de receita
 
 Examine quatro perspectivas em cada opção. A operação precisa conseguir financiá-la, o membro reconhecer um benefício, o facilitador dispor de capacidade e contrapartida e o parceiro conhecer os limites do acesso. Compare com manter ou reduzir a oferta. [Cálculos e caixa](medicao-e-economia.md)

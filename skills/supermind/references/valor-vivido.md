@@ -4,6 +4,10 @@ Guia de facilitação para gestores de clubes, empresas e serviços. Os exemplos
 
 ## O ponto de partida do gestor
 
+Na escuta, permita que a pessoa corrija o relato inicial. “O que pensava fazer antes? E hoje? Há alguma diferença? O que pesou, dentro ou fora do grupo?” Se a decisão comercial estiver em pauta, devolva a escolha em termos concretos. “Pensando no que importa para você, quer continuar, usar o tempo que resta até o vencimento ou encerrar aqui? Você pode escolher em particular, sem se justificar.” Adapte ao prazo e às condições de fato disponíveis. Mantenha essa decisão separada de exercícios coletivos.
+
+Se o membro relata uma intenção ou decisão, esclareça até onde ela avançou. Para algo ainda sem uso, pergunte diretamente “O que você ainda precisa conferir antes de experimentar isso, e o que faria você não seguir adiante?”. Ouça o critério da pessoa. Ofereça um teste pequeno se ela quiser. Para algo já usado, pergunte pelo efeito, pela referência de comparação e pelas outras influências. Se a pessoa ainda não viu benefício, acolha a avaliação sem conduzi-la a uma história positiva.
+
 Perguntar “valeu a pena?” convida a emitir um veredito. Para recuperar uma mudança que passou a parecer normal, reconstrua um episódio antes de pedir uma avaliação. A pessoa decide se reconhece benefício, perda ou ausência de mudança. Comece pelo que foi prometido, inclusive quando o resultado financeiro decepcionou. Ao investigar, mantenha três perguntas distintas.
 
 1. **Cumprimos o combinado?** Qual era a expectativa inicial, em que período e como seria verificada? O que foi entregue, alcançado ou ficou pendente?

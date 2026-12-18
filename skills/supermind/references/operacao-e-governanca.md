@@ -60,4 +60,10 @@ Antes de acelerar, procure um ciclo conduzido sem o fundador, primeiros vínculo
 
 Para uma vaga disputada, combine critérios acessíveis, declare conflitos e trate o empate de forma verificável. Descreva como, por qual canal e quando todos receberão o resultado, inclusive os não escolhidos. Proteja identidades. Informe como contestar erros, a data de revisão da fila e a próxima oportunidade que a equipe realmente consegue oferecer. Preserve tempo de aprendizagem, um responsável pela passagem e uma tarefa que o novo participante possa executar.
 
+Antes de enviar uma negativa, leia apenas o trecho que a pessoa receberá. Se houver critérios em sequência, distinga quem é elegível, quem tem prioridade e em que circunstância se desempata. A mensagem explica por que o argumento mais forte do destinatário muda ou não muda o resultado. Evite revelar a situação de terceiros ou prometer vagas, recursos ou suplências que ninguém aprovou.
+
+**Exemplo hipotético.** “A inscrição está completa, mas esta turma prioriza unidades que ainda não participaram. A data só desempata unidades com a mesma prioridade. Por isso, mesmo com sua inscrição antecipada, você ficou fora desta rodada. Posso conferir o cadastro com você hoje.” Ajuste o próximo passo ao motivo concreto.
+
+Se um acesso depende de exceção, informe no próprio diálogo o que permanece reservado, que autorização falta, quem pode verificá-la e como seguir sem acesso enquanto isso. Por exemplo, oferecer orientação sobre o pedido pelo canal oficial, com horário de retorno viável. O aval informal de alguém sem competência confirmada não substitui a autorização exigida.
+
 Ao mudar uma alçada, diferencie a regra geral da exceção. Escreva para a equipe quem autoriza o que ultrapassa o limite e onde encontrar essa pessoa e o suplente. Se o nome faltar, direcione a um papel com competência documentada e indique onde confirmar o canal antes da oferta. Uma fala ambígua pede correção por quem a fez. Verifique na revisão seguinte uma amostra das decisões normais e das exceções, sem centralizar de volta todas as aprovações.

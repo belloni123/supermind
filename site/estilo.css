@@ -97,3 +97,4 @@ footer{flex-direction:column;align-items:start;gap:12px}.split p:last-child{marg
 @media(max-width:390px){.levers select{font-size:13px}.sim{padding:20px 14px}.pager{gap:12px}nav{gap:7px;font-size:13px}}
 
 #teste summary{color:var(--yellow)}#teste details{border-color:#ffffff4f}
+#oficina details+details{margin-top:14px}#novarodada{scroll-margin-top:28px}

@@ -1,12 +1,26 @@
-# Supermind 2.1.0
+# Supermind 2.1.1
 
 Supermind é uma skill e um plugin para orientar quem lidera um clube de empresários, uma comunidade de membros ou grupos de pares em uma empresa. Ajuda a decidir como ampliar a participação preservando os vínculos existentes, distribuir responsabilidade para além do fundador e financiar a operação.
 
-[Leia a história pública das 100 perguntas](https://supermind-debate.vercel.app) · [Veja a validação da 2.1](docs/validacao-2.1.md) · [Abra a skill](skills/supermind/SKILL.md)
+[Leia a história pública das 100 perguntas](https://supermind-debate.vercel.app) · [Confira a versão 2.1.1](docs/validacao-2.1.1.md) · [Abra a skill](skills/supermind/SKILL.md)
+
+## O que a versão 2.1.1 corrigiu
+
+Em seis situações avaliadas por dois agentes sem identificar as versões, o Supermind 2.1.0 atendeu a 22 dos 24 critérios. As duas omissões mudavam o que o gestor podia fazer com a resposta.
+
+- Ao redigir uma recusa, explique na própria mensagem por que um critério prevalece sobre o outro e ofereça um próximo passo possível. Aplique o mesmo cuidado quando alguém pede uma exceção de acesso.
+- Ao testar a expansão, inclua o novo público e verifique se o trabalho cabe no tempo de cada facilitador. Defina como lidar com ausências e conferir se houve ajuda concreta sem depender do fundador.
+- Ao explorar o valor de uma decisão ainda sem uso, pergunte por evidências pendentes e acolha a possibilidade de o clube ter contribuído pouco ou nada.
+
+A revisão 2.1.1 cumpriu **24 de 24 critérios** na repetição dos mesmos seis casos. Em outros três cenários, dois foram completos e um ficou parcial. No piloto de produção, verificar que uma rotina mudou ainda deixa uma pergunta em aberto. **Que sugestão do colega pesou na decisão, se alguma?** O auditor considerou a lacuna resolvida na resposta ao contraponto, preservando a avaliação parcial da primeira resposta.
+
+[Veja exemplos e o método dos testes](docs/validacao-2.1.1.md) · [Abra a dinâmica de 20 minutos para 30 empresários](https://supermind-debate.vercel.app/#oficina)
+
+## Histórico da versão 2.1.0
 
 **Resultado da versão 2.1.0.** Na última repetição dos dez casos reservados, o auditor verificou as 30 condições e considerou as dez respostas integrais. A [história dos testes](docs/validacao-2.1.md) registra também a rodada que falhou, seus motivos e os limites dessa conclusão.
 
-## O que mudou
+### O que mudou na 2.1.0
 
 Uma proposta pode proteger a missão do clube e mesmo assim ser impossível de cumprir. Ao orientar sobre parcerias ou despesas, o Supermind agora verifica as duas condições antes de sugerir o aceite.
 
@@ -83,9 +97,9 @@ Uma devolutiva começa pela decisão sugerida, explica por que ela faz sentido, 
 
 ## Versões e material para compartilhar
 
-O [repositório privado](https://github.com/belloni123/supermind) reúne a versão 2.1.0, a documentação e os testes. Para consultar a linha de base, abra o [Supermind 2.0 original](https://github.com/belloni123/supermind/tree/5d5a1915eb3ae4705d54b26ffee2521c1cad8b2c). A comparação de três ambientes continua separada. A candidata rc.2 permanece em avaliação.
+O [repositório privado](https://github.com/belloni123/supermind) reúne a versão 2.1.1, a documentação e os testes. Para consultar a linha de base, abra o [Supermind 2.0 original](https://github.com/belloni123/supermind/tree/5d5a1915eb3ae4705d54b26ffee2521c1cad8b2c). A comparação de três ambientes continua separada. O [Supermind 2.1.0](https://github.com/belloni123/supermind/tree/5788b9e5656fe7fc3f0c9e74bcb9fdf720ec601c) continua acessível. As candidatas rc.2 a rc.4 seguem como material de pesquisa.
 
-Para compartilhar com alguém sem acesso ao repositório, envie o [caderno público do debate](https://supermind-debate.vercel.app). Ele traz dez casos recontados, uma dinâmica de 60 minutos para 30 empresários e uma simulação de caixa. A oficina de 45 minutos da skill é uma alternativa para encontros mais curtos. O site estático está em [site/](site/index.html) e pode ser testado no computador com `python3 -m http.server --bind 127.0.0.1 --directory site 8080`. Publique apenas a pasta `site/`.
+Para compartilhar com alguém sem acesso ao repositório, envie o [caderno público do debate](https://supermind-debate.vercel.app). Ele traz dez casos recontados, dinâmicas de 20 e 60 minutos para 30 empresários e uma simulação de caixa. A oficina de 45 minutos da skill é uma alternativa para encontros mais curtos. O site estático está em [site/](site/index.html) e pode ser testado no computador com `python3 -m http.server --bind 127.0.0.1 --directory site 8080`. Publique apenas a pasta `site/`.
 
 ## Instalação local no Codex
 
