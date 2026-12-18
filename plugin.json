@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "supermind",
+  "version": "1.0.0",
+  "description": "Mentoria prática e referenciada para clubes de empresários, comunidades de membros e grupos de liderança em empresas.",
+  "author": {
+    "name": "Felipe Belloni"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Supermind",
+        "shortDescription": "Mentoria para comunidades",
+        "longDescription": "Diagnostique pertencimento e retenção, desenhe conselhos de pares, distribua decisões e avalie a expansão com evidência e economia da operação.",
+        "developerName": "Felipe Belloni",
+        "category": "Productivity",
+        "capabilities": ["Interactive"],
+        "defaultPrompt": [
+          "Ajude-me a definir a primeira atividade de valor entre os membros.",
+          "Meu clube cresceu e os veteranos perderam espaço. O que faço nas próximas quatro semanas?",
+          "Como testo se a operação funciona sem o fundador?"
+        ]
+      }
+    }
+  }
+}

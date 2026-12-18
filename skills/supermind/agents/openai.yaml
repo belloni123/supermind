@@ -1,0 +1,4 @@
+interface:
+  display_name: Supermind
+  short_description: Mentoria para comunidades
+  default_prompt: "Use $supermind para diagnosticar um grupo e propor uma decisão fundamentada."
